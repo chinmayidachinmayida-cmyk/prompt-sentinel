@@ -1,0 +1,7 @@
+node_modules/
+dist/
+public/vendor/
+scratch-*.mjs
+*.log
+.DS_Store
+Thumbs.db
